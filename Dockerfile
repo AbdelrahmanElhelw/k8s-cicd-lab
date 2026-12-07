@@ -9,8 +9,8 @@ RUN npm ci --omit=dev
 # Stage 2: Production runtime
 FROM alpine:3.24
 
-RUN apk add --no-cache nodejs-current
-
+RUN apk upgrade --no-cache && \
+    apk add --no-cache nodejs-current
 
 WORKDIR /app
 
