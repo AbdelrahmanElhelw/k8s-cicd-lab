@@ -14,7 +14,7 @@ spec:
       spec:
         containers:
           - name: node-app
-            image: ghcr.io/abdelrahmanelhelw/k8s-cicd-lab:sha-4a837c2
+            image: ghcr.io/abdelrahmanelhelw/k8s-cicd-lab:sha-e0f18df
             ports:
               - containerPort: 3000
 
