@@ -1,3 +1,11 @@
+# Lightweight Monitoring Lab
+defaultRules:
+  create: false
+
+alertmanager:
+  enabled: false
+
+
 # Prometheus Server
 prometheus:
   prometheusSpec:
@@ -13,10 +21,11 @@ prometheus:
 
 # Grafana
 grafana:
+  defaultDashboardsEnabled: false
   resources:
     requests:
       cpu: 50m
       memory: 128Mi
     limits:
       cpu: 300m
-      memory: 256Miذ
+      memory: 256Mi
